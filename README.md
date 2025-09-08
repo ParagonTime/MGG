@@ -1,7 +1,5 @@
 # MGG - My Git Guide
 
-## Git и SSH шпаргалка
-
 ### Настройка Git
 
 ```bash
